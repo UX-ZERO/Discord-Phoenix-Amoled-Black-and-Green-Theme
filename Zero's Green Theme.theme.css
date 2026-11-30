@@ -1,0 +1,107 @@
+/**
+ * @name Zero's Green Theme
+ * @description Amoled black and phosphor matrix green theme for Desktop Discord Phoenix
+ * @version 1.0.0
+ * @author toxin.zero
+ */
+
+:root {
+  /* Core Phoenix Theme Variables */
+  --bg-tertiary: #000000;
+  --bg-secondary: #030904;
+  --bg-primary: #000000;
+  --bg-elevated: #08120a;
+  --accent-color: #00ff41;
+  --text-normal: #faeeee;
+  --text-muted: #4a8c5c;
+  --ui-border-color: #0f2e17;
+
+  /* Extended Discord Surface & Variable Overrides */
+  --background-primary: var(--bg-primary);
+  --background-secondary: var(--bg-secondary);
+  --background-secondary-alt: #020603;
+  --background-tertiary: var(--bg-tertiary);
+  --background-floating: var(--bg-elevated);
+  --background-accent: var(--accent-color);
+  --background-modifier-hover: rgba(0, 255, 65, 0.08);
+  --background-modifier-active: rgba(0, 255, 65, 0.14);
+  --background-modifier-selected: rgba(0, 255, 65, 0.18);
+  --background-modifier-accent: var(--ui-border-color);
+
+  /* Text & Links */
+  --header-primary: #ffffff;
+  --header-secondary: #8bc99b;
+  --text-link: var(--accent-color);
+  --channels-default: var(--text-muted);
+  --channel-icon: var(--text-muted);
+  --interactive-normal: #9ed4ac;
+  --interactive-hover: #faeeee;
+  --interactive-active: var(--accent-color);
+  --interactive-muted: #264d30;
+
+  /* Chat Box, Scrollbars & Brand Accents */
+  --channeltextarea-background: #050d07;
+  --input-background: #050d07;
+  --scrollbar-thin-thumb: #0f2e17;
+  --scrollbar-thin-track: transparent;
+  --scrollbar-auto-thumb: #0f2e17;
+  --scrollbar-auto-track: #000000;
+  --brand-experiment: var(--accent-color);
+  --brand-experiment-560: #00cc34;
+  --brand-experiment-600: #009927;
+}
+
+/* Crisp 1px terminal borders across panes */
+nav[aria-label="Servers sidebar"],
+div[class*="sidebar_"],
+main[class*="chatContent_"],
+aside[class*="membersWrap_"],
+section[class*="panels_"],
+div[class*="form_"] > div[class*="channelTextArea_"] {
+  border-color: var(--ui-border-color) !important;
+}
+
+div[class*="sidebar_"] {
+  border-right: 1px solid var(--ui-border-color);
+}
+
+aside[class*="membersWrap_"] {
+  border-left: 1px solid var(--ui-border-color);
+}
+
+/* Terminal-styled message input box */
+div[class*="channelTextArea_"] {
+  background-color: var(--channeltextarea-background) !important;
+  border: 1px solid var(--ui-border-color) !important;
+  border-radius: 4px !important;
+}
+
+div[class*="channelTextArea_"]:focus-within {
+  border-color: var(--accent-color) !important;
+  box-shadow: 0 0 8px rgba(0, 255, 65, 0.2);
+}
+
+/* Active & unread channel indicators */
+div[class*="modeSelected_"] div[class*="link_"] {
+  background-color: rgba(0, 255, 65, 0.14) !important;
+  border-left: 2px solid var(--accent-color);
+}
+
+div[class*="modeUnreadImportant_"] div[class*="name_"],
+div[class*="modeSelected_"] div[class*="name_"] {
+  color: var(--accent-color) !important;
+}
+
+/* Codeblocks & inline code */
+code,
+pre {
+  background-color: #030904 !important;
+  border: 1px solid var(--ui-border-color) !important;
+  color: #00ff41 !important;
+}
+
+/* Selection highlight */
+::selection {
+  background: rgba(0, 255, 65, 0.3);
+  color: #ffffff;
+}
